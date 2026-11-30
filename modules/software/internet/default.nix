@@ -8,9 +8,7 @@
   # -- Flatpak packages.
   services.flatpak = {
     packages = [
-      # Added in /systems/__common/software.nix.
-#       "org.mozilla.firefox" # Verified. FOSS. Firefox.
-
+      "org.mozilla.firefox" # Verified. FOSS. Firefox.
       "app.zen_browser.zen" # Verified. FOSS. Firefox fork, cool features.
       "org.torproject.torbrowser-launcher" # Verified. FOSS. Firefox fork, uses the Tor network.
       "io.github.ungoogled_software.ungoogled_chromium" # Verified. FOSS. Chromium fork, removes Google web services.

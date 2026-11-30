@@ -25,7 +25,7 @@
     ];
 
     packages = [
-      "com.github.tchx84.Flatseal" # Verified. FOSS. Flatpak permissions manager.
+#       "com.github.tchx84.Flatseal" # Verified. FOSS. Flatpak permissions manager.
 
       "org.kde.kate" # Verified. FOSS. Basic code editor.
       "org.mozilla.firefox" # Verified. FOSS. Firefox.

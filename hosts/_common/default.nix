@@ -19,6 +19,8 @@
   boot.loader.grub.device = "/dev/nvme0n1";
   boot.loader.grub.useOSProber = true;
 
+  boot.kernelParams = [ "usbcore.autosuspend=-1" ];
+
   # Network.
   networking.hostName = lib.mkDefault "undefined";
   # networking.wireless.enable = true;  # Enables wireless support via wpa_supplicant.
