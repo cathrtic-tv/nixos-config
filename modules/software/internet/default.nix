@@ -10,7 +10,7 @@
     packages = [
       "org.mozilla.firefox" # Verified. FOSS. Firefox.
 #       "app.zen_browser.zen" # Verified. FOSS. Firefox fork, buggy but has cool features.
-      "io.gitlab.librewolf-community" # Verified. FOSS. Firefox, privacy and security focused.
+      "io.gitlab.librewolf-community" # Verified. FOSS. Firefox fork, privacy and security focused.
       "org.torproject.torbrowser-launcher" # Verified. FOSS. Firefox fork, uses the Tor network.
       "io.github.ungoogled_software.ungoogled_chromium" # Verified. FOSS. Chromium fork, removes Google web services.
 
@@ -25,6 +25,6 @@
   # -- VPN.
   services.mullvad-vpn = {
     enable = true;
-    package = pkgs.mullvad-vpn; # Enable GUI.
+    package = pkgs.mullvad-vpn; # Include GUI.
   };
 }
