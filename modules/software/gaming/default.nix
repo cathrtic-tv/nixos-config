@@ -10,9 +10,11 @@
 
   # -- Packages.
   environment.systemPackages = [
-    pkgs.vulkan-tools # Provides vulkaninfo command.
-    pkgs.mangohud # Vulkan performance overlay. https://wiki.archlinux.org/title/MangoHud.
-    pkgs.prismlauncher # Minecraft launcher.
+    pkgs.vulkan-tools # FOSS. Provides vulkaninfo command.
+    pkgs.mangohud # FOSS. Vulkan performance overlay. 
+
+    pkgs.heroic # FOSS. Epic Games, GOG, and Amazon Prime launcher.
+    pkgs.prismlauncher # FOSS. Minecraft launcher.
   ];
 
   # -- Flatpak packages.
@@ -22,8 +24,7 @@
   };
 
   # -- Steam.
-  programs.gamescope.enable = true; # SteamOS window management.
-  programs.steam = {
+  programs.steam = { # Proprietary. PC video gaymes launcher.
     enable = true;
     extraCompatPackages = [
       pkgs.proton-ge-bin # Community fork of Proton.
@@ -36,5 +37,6 @@
   };
 
   # -- Misc.
+  programs.gamescope.enable = true; # SteamOS window management. https://wiki.archlinux.org/title/Gamescope.
   programs.gamemode.enable = true; # Gaming optimisations. https://wiki.archlinux.org/title/GameMode.
 }
