@@ -2,6 +2,7 @@
 
 {
   imports = [
+    ./ai-models
     ./creative
     ./development
     ./gaming
