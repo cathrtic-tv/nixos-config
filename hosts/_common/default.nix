@@ -19,8 +19,6 @@
   boot.loader.grub.device = "/dev/nvme0n1";
   boot.loader.grub.useOSProber = true;
 
-  boot.kernelParams = [ "usbcore.autosuspend=-1" ];
-
   # Network.
   networking.hostName = lib.mkDefault "undefined";
   # networking.wireless.enable = true;  # Enables wireless support via wpa_supplicant.
@@ -71,7 +69,21 @@
   console.keyMap = "uk";
 
   # Enable CUPS to print documents.
-  services.printing.enable = true;
+  services.printing = {
+    enable = true;
+    drivers = with pkgs; [
+      cups-filters
+      cups-browsed
+      gutenprint
+      cnijfilter2
+    ];
+  };
+
+  services.avahi = {
+    enable = true;
+    nssmdns4 = true;
+    openFirewall = true;
+  };
 
   # Reports battery and power information.
   services.upower.enable = true;
