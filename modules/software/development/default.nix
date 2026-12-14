@@ -4,6 +4,7 @@
   # -- Packages.
   environment.systemPackages = [
     pkgs.godot # FOSS. 2D and 3D game engine.
+    pkgs.nodejs_26 # FOSS. JavaScript runtime, and package manager.
   ];
 
   # -- Flatpak packages.
