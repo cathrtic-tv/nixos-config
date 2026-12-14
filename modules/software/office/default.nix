@@ -3,6 +3,7 @@
 {
   # -- Packages.
   environment.systemPackages = [
+    pkgs.fontforge # FOSS. Font editor.
   ];
 
   # -- Flatpak packages.
