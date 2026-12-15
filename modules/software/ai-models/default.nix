@@ -17,6 +17,5 @@
         # FOSS. Runs AI models locally.
         enable = true;
         package = pkgs.ollama-cuda;
-        models = "/mnt/storage_software/ollama";
     };
 }

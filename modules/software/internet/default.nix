@@ -26,6 +26,6 @@
     services.mullvad-vpn = {
         # FOSS. Mullvad VPN service and client.
         enable = true;
-        package = pkgs.mullvad-vpn; # Includes GUI.
+        gui.enable = true;
     };
 }
