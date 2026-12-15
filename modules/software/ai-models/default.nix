@@ -4,7 +4,7 @@
     # -- Packages.
     environment.systemPackages = [
         pkgs.opencode # FOSS. Terminal based AI coding agent.
-        # pkgs.handy # FOSS. Speech to text.
+        pkgs.handy # FOSS. Speech to text.
     ];
 
     # -- Flatpak packages.
