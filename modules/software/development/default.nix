@@ -3,7 +3,10 @@
 {
   # -- Packages.
   environment.systemPackages = [
+    pkgs.vscodium # FOSS. Community-driven distribution of VSCode.
     pkgs.godot # FOSS. 2D and 3D game engine.
+
+    pkgs.nixfmt # FOSS. Official Nix formatter. 
     pkgs.nodejs_26 # FOSS. JavaScript runtime, and package manager.
   ];
 
@@ -11,7 +14,6 @@
   services.flatpak = {
     packages = [
       "org.kde.kate" # Verified. FOSS. Basic code editor.
-      "com.vscodium.codium" # Verified. FOSS. Community-driven distribution of VSCode.
       "com.usebottles.bottles" # Verified. FOSS. Runs Windows software on Linux.
     ];
   };
