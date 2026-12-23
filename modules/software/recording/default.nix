@@ -9,16 +9,25 @@
     };
 
     # -- Packages.
-    environment.systemPackages = [
-        pkgs.obs-studio-plugins.obs-vkcapture # Needed for non-Flatpak OBSVkCapture captures.
-    ];
+    environment.systemPackages = [ ];
 
     # -- Flatpak packages.
     services.flatpak = {
-        packages = [
-            "com.obsproject.Studio" # Verified. FOSS. Recording and live streaming.
-            "com.obsproject.Studio.Plugin.OBSVkCapture" # FOSS. Vulkan/OpenGL app captures.
-            "com.obsproject.Studio.Plugin.PipeWireAudioCapture" # FOSS. PipeWire audio captures.
+        packages = [ ];
+    };
+
+    # -- OBS.
+    programs.obs-studio = {
+        # FOSS. Recording and live streaming.
+        enable = true;
+        package = (
+            pkgs.obs-studio.override {
+                cudaSupport = true;
+            }
+        );
+        plugins = [
+            pkgs.obs-studio-plugins.obs-vkcapture # FOSS. Vulkan/OpenGL app captures.
+            pkgs.obs-studio-plugins.obs-pipewire-audio-capture # FOSS. PipeWire audio captures.
         ];
     };
 
