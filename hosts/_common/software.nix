@@ -6,13 +6,6 @@
     environment.systemPackages = [
         pkgs.fastfetch # FOSS. Information about the system.
         pkgs.smartmontools # FOSS. Information about drive health.
-        pkgs.wl-clipboard # FOSS. Wayland clipboard utilities.
-        pkgs.wget # FOSS. Download files and webpages.
-        pkgs.yt-dlp # FOSS. Download audio and video from websites.
-
-        pkgs.ffmpeg # FOSS. Record, edit, and convert audio and video files.
-        pkgs.imagemagick # FOSS. Generate, edit, and convert image files.
-        pkgs.mat2 # FOSS. View and remove file metadata.
         pkgs.htop
         pkgs.btop
     ];
